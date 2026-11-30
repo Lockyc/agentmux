@@ -56,7 +56,7 @@ amux
 
 ## Prerequisites
 
-- tmux >= 3.6
+- tmux >= 3.6 (older versions work, except editing notes)
 - `toml2json`: `brew install toml2json`
 - `jq`: `brew install jq`
 - A local OpenAI-compatible LLM endpoint (optional — for AI summary status lines; e.g. LM Studio, Ollama)
@@ -348,8 +348,9 @@ Needs `shellcheck` and `expect` (neither is needed to use agentmux).
 ```sh
 just gate               # shellcheck + the test suite (test.sh)
 bash tests/mouse/run.sh # status-bar click tests (expect-driven pty)
-just bench              # presence-probe timing (sidecar fast path vs ledger fallback)
 ```
+
+Branch model and release process: [CLAUDE.md](CLAUDE.md).
 
 ## License
 

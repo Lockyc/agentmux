@@ -180,6 +180,8 @@ Updating an installed clone: `amux --update` (= `git -C ~/.agentmux pull --ff-on
 
 The Claude Code hook path is `~/.agentmux/scripts/claude/status.sh`. Scripts do **not** need to be copied to `~/.claude/hooks/`.
 
+`just bench` times the presence probe warden polls: the sidecar fast path and the ledger fallback.
+
 **Deploying a `tmux` config change to already-running servers.** Scripts are live
 immediately, but `agent.conf`/`agentmux.conf` options are `set -g`, evaluated *once* when a
 server sources them — so an edit doesn't reach a running agent server on `git pull`/`amux
